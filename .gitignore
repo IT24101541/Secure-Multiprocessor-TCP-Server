@@ -1,0 +1,12 @@
+# Compiled binaries
+server_1541
+*.o
+*.out
+
+# Runtime state & logs
+*.log
+sessions.txt
+lockout.txt
+
+# Windows NTFS alternate data stream metadata
+*:Zone.Identifier
