@@ -6,8 +6,7 @@ SRC = server_1541.c
 
 all: $(TARGET)
 
-$(TARGET) : $(SRC)
-	$(CC) $(CFLAGS) -o $(TARGET) $(SRC) $(LIBS)
+$(TARGET) : $(SRC)$(CC) $(CFLAGS) -o $(TARGET) $(SRC) $(LIBS)
 
 clean:
 	rm -f $(TARGET)
